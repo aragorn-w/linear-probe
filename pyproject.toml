@@ -1,0 +1,11 @@
+[project]
+name = "linear-probe"
+version = "0.1.0"
+description = "Linear classifier probes for interpreting transformer representations (Alain & Bengio, 2016)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.0",
+    "transformer-lens>=2.0",
+    "matplotlib>=3.8",
+]
